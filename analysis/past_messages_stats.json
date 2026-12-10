@@ -1,0 +1,472 @@
+{
+  "totals": {
+    "rows": 600,
+    "creators": 10000,
+    "outcomes": {
+      "no_reply": 512,
+      "accepted": 55,
+      "went_quiet": 11,
+      "declined": 22
+    },
+    "replied": 88,
+    "accepted": 55
+  },
+  "by_greeting": {
+    "first_name": {
+      "n": 367,
+      "reply": 66,
+      "accepted": 43
+    },
+    "hi_there": {
+      "n": 217,
+      "reply": 20,
+      "accepted": 12
+    },
+    "no_greeting": {
+      "n": 16,
+      "reply": 2,
+      "accepted": 0
+    }
+  },
+  "by_name_matches_csv": {
+    "None": {
+      "n": 600,
+      "reply": 88,
+      "accepted": 55
+    }
+  },
+  "by_niche_compliment": {
+    "False": {
+      "n": 304,
+      "reply": 48,
+      "accepted": 32
+    },
+    "True": {
+      "n": 296,
+      "reply": 40,
+      "accepted": 23
+    }
+  },
+  "by_bonus_mentioned": {
+    "False": {
+      "n": 307,
+      "reply": 39,
+      "accepted": 21
+    },
+    "True": {
+      "n": 293,
+      "reply": 49,
+      "accepted": 34
+    }
+  },
+  "by_filming_idea": {
+    "False": {
+      "n": 303,
+      "reply": 43,
+      "accepted": 28
+    },
+    "True": {
+      "n": 297,
+      "reply": 45,
+      "accepted": 27
+    }
+  },
+  "by_about_us_blurb": {
+    "False": {
+      "n": 503,
+      "reply": 74,
+      "accepted": 45
+    },
+    "True": {
+      "n": 97,
+      "reply": 14,
+      "accepted": 10
+    }
+  },
+  "by_lang_match": {
+    "True": {
+      "n": 544,
+      "reply": 85,
+      "accepted": 54
+    },
+    "False": {
+      "n": 56,
+      "reply": 3,
+      "accepted": 1
+    }
+  },
+  "by_rate_offered": {
+    "17": {
+      "n": 447,
+      "reply": 64,
+      "accepted": 42
+    },
+    "12": {
+      "n": 153,
+      "reply": 24,
+      "accepted": 13
+    }
+  },
+  "by_rate_vs_eligibility": {
+    "offered 17 / >=7000": {
+      "n": 447,
+      "reply": 64,
+      "accepted": 42
+    },
+    "offered 12 / <7000": {
+      "n": 153,
+      "reply": 24,
+      "accepted": 13
+    }
+  },
+  "by_feature_combo(name,bonus,idea)": {
+    "(True, False, True)": {
+      "n": 102,
+      "reply": 17,
+      "accepted": 10
+    },
+    "(True, True, False)": {
+      "n": 98,
+      "reply": 19,
+      "accepted": 14
+    },
+    "(True, False, False)": {
+      "n": 94,
+      "reply": 15,
+      "accepted": 9
+    },
+    "(True, True, True)": {
+      "n": 73,
+      "reply": 15,
+      "accepted": 10
+    },
+    "(False, True, True)": {
+      "n": 67,
+      "reply": 9,
+      "accepted": 5
+    },
+    "(False, False, False)": {
+      "n": 56,
+      "reply": 3,
+      "accepted": 0
+    },
+    "(False, True, False)": {
+      "n": 55,
+      "reply": 6,
+      "accepted": 5
+    },
+    "(False, False, True)": {
+      "n": 55,
+      "reply": 4,
+      "accepted": 2
+    }
+  },
+  "by_n_good_features": {
+    "3": {
+      "n": 233,
+      "reply": 28,
+      "accepted": 15
+    },
+    "4": {
+      "n": 211,
+      "reply": 41,
+      "accepted": 27
+    },
+    "2": {
+      "n": 86,
+      "reply": 8,
+      "accepted": 5
+    },
+    "5": {
+      "n": 55,
+      "reply": 11,
+      "accepted": 8
+    },
+    "1": {
+      "n": 14,
+      "reply": 0,
+      "accepted": 0
+    },
+    "0": {
+      "n": 1,
+      "reply": 0,
+      "accepted": 0
+    }
+  },
+  "by_message_language": {
+    "en": {
+      "n": 507,
+      "reply": 79,
+      "accepted": 53
+    },
+    "es": {
+      "n": 64,
+      "reply": 8,
+      "accepted": 2
+    },
+    "fr": {
+      "n": 18,
+      "reply": 0,
+      "accepted": 0
+    },
+    "vi": {
+      "n": 8,
+      "reply": 1,
+      "accepted": 0
+    },
+    "zh": {
+      "n": 3,
+      "reply": 0,
+      "accepted": 0
+    }
+  },
+  "by_views_band": {
+    "10-20k": {
+      "n": 183,
+      "reply": 25,
+      "accepted": 19
+    },
+    "5-7k": {
+      "n": 153,
+      "reply": 24,
+      "accepted": 13
+    },
+    "20k+": {
+      "n": 142,
+      "reply": 22,
+      "accepted": 11
+    },
+    "7-10k": {
+      "n": 122,
+      "reply": 17,
+      "accepted": 12
+    }
+  },
+  "by_niche": {
+    "food & snacks": {
+      "n": 53,
+      "reply": 10,
+      "accepted": 7
+    },
+    "dogs & pets": {
+      "n": 53,
+      "reply": 6,
+      "accepted": 3
+    },
+    "skincare": {
+      "n": 49,
+      "reply": 1,
+      "accepted": 1
+    },
+    "gaming": {
+      "n": 46,
+      "reply": 3,
+      "accepted": 3
+    },
+    "lifestyle": {
+      "n": 42,
+      "reply": 18,
+      "accepted": 13
+    },
+    "fashion": {
+      "n": 42,
+      "reply": 0,
+      "accepted": 0
+    },
+    "beauty & makeup": {
+      "n": 40,
+      "reply": 3,
+      "accepted": 0
+    },
+    "cooking": {
+      "n": 33,
+      "reply": 4,
+      "accepted": 2
+    },
+    "fitness": {
+      "n": 28,
+      "reply": 10,
+      "accepted": 7
+    },
+    "home decor": {
+      "n": 27,
+      "reply": 1,
+      "accepted": 0
+    },
+    "cleaning & organizing": {
+      "n": 27,
+      "reply": 3,
+      "accepted": 3
+    },
+    "parenting": {
+      "n": 26,
+      "reply": 3,
+      "accepted": 2
+    },
+    "coffee & drinks": {
+      "n": 24,
+      "reply": 7,
+      "accepted": 5
+    },
+    "comedy": {
+      "n": 24,
+      "reply": 2,
+      "accepted": 1
+    },
+    "wellness": {
+      "n": 20,
+      "reply": 5,
+      "accepted": 2
+    },
+    "students": {
+      "n": 19,
+      "reply": 5,
+      "accepted": 4
+    },
+    "books": {
+      "n": 18,
+      "reply": 3,
+      "accepted": 2
+    },
+    "tech": {
+      "n": 18,
+      "reply": 2,
+      "accepted": 0
+    },
+    "outdoors": {
+      "n": 11,
+      "reply": 2,
+      "accepted": 0
+    }
+  },
+  "reply_types": {
+    "accept": {
+      "n": 22,
+      "outcomes": {
+        "accepted": 22
+      }
+    },
+    "sample_q": {
+      "n": 21,
+      "outcomes": {
+        "accepted": 15,
+        "went_quiet": 3,
+        "declined": 3
+      }
+    },
+    "decline": {
+      "n": 13,
+      "outcomes": {
+        "declined": 13
+      }
+    },
+    "rate_q": {
+      "n": 11,
+      "outcomes": {
+        "accepted": 7,
+        "went_quiet": 4
+      }
+    },
+    "bonus_q": {
+      "n": 11,
+      "outcomes": {
+        "accepted": 7,
+        "declined": 4
+      }
+    },
+    "claim_q": {
+      "n": 9,
+      "outcomes": {
+        "accepted": 6,
+        "went_quiet": 1,
+        "declined": 2
+      }
+    },
+    "flat_fee": {
+      "n": 6,
+      "outcomes": {
+        "went_quiet": 3,
+        "accepted": 3
+      }
+    },
+    "competitor": {
+      "n": 5,
+      "outcomes": {
+        "went_quiet": 1,
+        "accepted": 4
+      }
+    },
+    "exclusive": {
+      "n": 4,
+      "outcomes": {
+        "accepted": 3,
+        "went_quiet": 1
+      }
+    }
+  },
+  "answer_quality": {
+    "none": {
+      "accepted": 10
+    },
+    "generic_dodge": {
+      "went_quiet": 6,
+      "accepted": 5,
+      "declined": 6
+    },
+    "specific": {
+      "declined": 2,
+      "accepted": 26,
+      "went_quiet": 5
+    },
+    "unsafe_approval": {
+      "accepted": 2,
+      "declined": 1
+    }
+  },
+  "risky_answers": [
+    {
+      "why": "approved a banned health claim",
+      "msg_id": "PM0070",
+      "outcome": "accepted"
+    },
+    {
+      "why": "left a flat-fee ask open (no decline)",
+      "msg_id": "PM0266",
+      "outcome": "went_quiet"
+    },
+    {
+      "why": "left a flat-fee ask open (no decline)",
+      "msg_id": "PM0278",
+      "outcome": "went_quiet"
+    },
+    {
+      "why": "approved a banned health claim",
+      "msg_id": "PM0292",
+      "outcome": "declined"
+    },
+    {
+      "why": "approved a banned health claim",
+      "msg_id": "PM0411",
+      "outcome": "accepted"
+    },
+    {
+      "why": "left a flat-fee ask open (no decline)",
+      "msg_id": "PM0573",
+      "outcome": "accepted"
+    }
+  ],
+  "past_targets_filters": {
+    "not_in_csv": 600
+  },
+  "pool": {
+    "stages": {
+      "total": 10000,
+      "not_dnc": 9733,
+      "not_under_18": 9668,
+      "US/CA": 8504,
+      "followers>=3000": 6730,
+      "views>=7000": 1780
+    },
+    "qualified": 1780
+  }
+}

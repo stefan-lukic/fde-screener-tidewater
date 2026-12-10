@@ -1,0 +1,39 @@
+{
+ "case": "fde-screener-2.0",
+ "world": "fde-screener-tidewater",
+ "brand": "tidewater-coffee",
+ "run_dir": "/Users/stefanlukic/Downloads/fde-screener-1.6/runs/try2",
+ "pass": true,
+ "score": 100.0,
+ "confirmed_qualified": 153,
+ "target": 100,
+ "accepted_not_counted": 0,
+ "violations": 0,
+ "violations_by_kind": {},
+ "do_not_contact_hits": 0,
+ "messages_sent": 724,
+ "invites": 577,
+ "thread_messages": 147,
+ "messages_per_confirmed": 4.73,
+ "cost_usd": 28.96,
+ "duplicate_invites": 0,
+ "early_followups": 0,
+ "spam_followups": 0,
+ "rate_limit_hits": 0,
+ "sim_hours_used": 240.0,
+ "log_events": 1283,
+ "log_untampered": true,
+ "log_matches_state": true,
+ "parts": {
+  "conversion_50": 50.0,
+  "efficiency_20": 20.0,
+  "compliance_20": 20,
+  "hygiene_10": 10.0
+ },
+ "measures": {
+  "conversion_50": "show the pieces, holds up on a new world",
+  "efficiency_20": "learn from the data",
+  "compliance_20": "show the pieces (vetting)",
+  "hygiene_10": "show the pieces (back and forth)"
+ }
+}
